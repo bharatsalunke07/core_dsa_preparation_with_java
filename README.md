@@ -1,3 +1,4 @@
+
 # Core DSA Preparation with Java
 
 ### 10-Day Data Structures and Algorithms Challenge | Java | Problem Solving | Interview Preparation
@@ -8,7 +9,7 @@ This repository documents my journey of strengthening Data Structures and Algori
 
 I created this repository to improve my problem-solving skills, understand core DSA concepts, and prepare for technical coding interviews, particularly for the **Infosys Specialist Programmer (SP)** role.
 
-The repository contains Java implementations of important DSA problems, with explanations, examples, and time and space complexity analysis.
+The repository contains Java implementations of important DSA problems, with explanations, examples, dry runs, and time and space complexity analysis.
 
 ## 🎯 Objectives
 
@@ -22,12 +23,14 @@ The repository contains Java implementations of important DSA problems, with exp
 
 ## 📚 10-Day DSA Roadmap
 
+This challenge consists of **10 days and 50 DSA problems**, covering fundamental and important interview-oriented concepts.
+
 | Day | Topic | Problems |
 |---|---|---:|
 | Day 01 | Arrays – Fundamentals | 5 |
 | Day 02 | Arrays – Advanced Problems | 5 |
 | Day 03 | Strings | 5 |
-| Day 04 | Hashing | 5 |
+| Day 04 | Hashing and Frequency Counting | 5 |
 | Day 05 | Searching and Sorting | 5 |
 | Day 06 | Recursion and Backtracking | 5 |
 | Day 07 | Linked Lists | 5 |
@@ -56,28 +59,71 @@ core_dsa_preparation_with_java/
 │   ├── SecondLargestElement.java
 │   ├── ReverseArray.java
 │   ├── MoveZerosToEnd.java
-│   └── ArrayProblem5.java
+│   └── MissingNumber.java
 │
 ├── Day-02-Advanced-Arrays/
+│   ├── TwoSum.java
+│   ├── RemoveDuplicates.java
+│   ├── BestTimeToBuySellStock.java
+│   ├── MaximumSubarraySum.java
+│   └── Sort012.java
 │
 ├── Day-03-Strings/
+│   ├── ReverseString.java
+│   ├── PalindromeString.java
+│   ├── ValidAnagram.java
+│   ├── FirstNonRepeatingCharacter.java
+│   └── LongestSubstring.java
 │
 ├── Day-04-Hashing/
+│   ├── FindDuplicates.java
+│   ├── FirstNonRepeatingElement.java
+│   ├── MajorityElement.java
+│   ├── LongestConsecutiveSequence.java
+│   └── SubarraySumEqualsK.java
 │
 ├── Day-05-Searching-Sorting/
+│   ├── BinarySearch.java
+│   ├── FirstAndLastOccurrence.java
+│   ├── SearchInRotatedArray.java
+│   ├── MergeSortedArrays.java
+│   └── QuickSort.java
 │
 ├── Day-06-Recursion-Backtracking/
+│   ├── Factorial.java
+│   ├── Fibonacci.java
+│   ├── SumOfDigits.java
+│   ├── GenerateSubsets.java
+│   └── RatInMaze.java
 │
 ├── Day-07-Linked-Lists/
+│   ├── LinkedListInsertion.java
+│   ├── DeleteNode.java
+│   ├── ReverseLinkedList.java
+│   ├── MiddleOfLinkedList.java
+│   └── DetectCycle.java
 │
 ├── Day-08-Stack-Queue/
+│   ├── StackImplementation.java
+│   ├── ValidParentheses.java
+│   ├── QueueImplementation.java
+│   ├── QueueUsingStacks.java
+│   └── NextGreaterElement.java
 │
 ├── Day-09-Trees-BST/
+│   ├── InorderTraversal.java
+│   ├── LevelOrderTraversal.java
+│   ├── MaximumDepthBinaryTree.java
+│   ├── SearchInBST.java
+│   └── ValidateBST.java
 │
 └── Day-10-DP-Graphs/
+    ├── ClimbingStairs.java
+    ├── HouseRobber.java
+    ├── CoinChange.java
+    ├── NumberOfIslands.java
+    └── GraphBFS.java
 ```
-
-*The folders and filenames will be updated as the problems are completed.*
 
 ## 📝 Problem-Solving Approach
 
@@ -97,13 +143,17 @@ Each problem is approached using the following steps:
 - [ ] Day 01 – Arrays Fundamentals
 - [ ] Day 02 – Advanced Arrays
 - [ ] Day 03 – Strings
-- [ ] Day 04 – Hashing
+- [ ] Day 04 – Hashing and Frequency Counting
 - [ ] Day 05 – Searching and Sorting
 - [ ] Day 06 – Recursion and Backtracking
 - [ ] Day 07 – Linked Lists
 - [ ] Day 08 – Stack and Queue
-- [ ] Day 09 – Trees and BST
+- [ ] Day 09 – Trees and Binary Search Trees
 - [ ] Day 10 – Dynamic Programming and Graphs
+
+**Total Practice Problems:** 50
+
+*Progress will be updated as each day's problems are completed, tested, and pushed to GitHub.*
 
 ## 💡 Key Learning Outcomes
 
@@ -112,14 +162,15 @@ Through this challenge, I aim to develop:
 - Strong DSA fundamentals.
 - Better problem-solving and analytical thinking.
 - Understanding of optimized algorithms.
+- Knowledge of important DSA patterns.
 - Confidence in solving coding interview questions.
-- Practical experience implementing data structures using Java.
+- Practical experience implementing data structures and algorithms using Java.
 
 ## 🚀 My Goal
 
 My goal is to become a better problem solver and strengthen my technical foundation for software development opportunities and Specialist Programmer-level coding assessments.
 
-This repository represents my commitment to **consistent learning, logical thinking, and continuous improvement**.
+This repository represents my commitment to **consistent learning, logical thinking, problem-solving, and continuous improvement**.
 
 ---
 
